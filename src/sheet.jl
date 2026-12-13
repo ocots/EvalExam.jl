@@ -149,7 +149,7 @@ p = blanck_sheet()
 #
 labels = ["1a", "1b", "1c", "2a", "2b", "2c", "3a", "3b", "3c", 
 "4a", "4b", "4c", "5a", "5b", "5c", "6a", "6b", "6c", "7a", "7b"]
-questions!(p, [xx, yy], labels[1:end])
+questions!(p, [xx, yy], labels[1:5])
 
 # numero/name
 Δy_question = _Δy_question()
